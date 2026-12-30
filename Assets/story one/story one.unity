@@ -4575,7 +4575,7 @@ MonoBehaviour:
   m_text: ver 0.0
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8ccc43fac774d8c4ba1dfd3d8e584112, type: 2}
-  m_sharedMaterial: {fileID: 5448154608910584420, guid: 8bfb12eadd84220469d7024e4d79ae08, type: 2}
+  m_sharedMaterial: {fileID: -1686075178704036061, guid: 8ccc43fac774d8c4ba1dfd3d8e584112, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4621,7 +4621,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
-  m_ActiveFontFeatures: 00000000
+  m_ActiveFontFeatures: 6e72656b
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -5592,10 +5592,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0
-    y: 0.0005710088
-    width: 1
-    height: 0.998858
+    x: 0.21326163
+    y: 0
+    width: 0.57347673
+    height: 1
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -5881,17 +5881,17 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Start Game
+  m_text: "\u958B\u59CB\u904A\u6232"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8ccc43fac774d8c4ba1dfd3d8e584112, type: 2}
-  m_sharedMaterial: {fileID: 5448154608910584420, guid: 8bfb12eadd84220469d7024e4d79ae08, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 44ce208b68babb1438b8ab2320c8279a, type: 2}
+  m_sharedMaterial: {fileID: 793938890640283385, guid: 44ce208b68babb1438b8ab2320c8279a, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -5908,14 +5908,14 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 24
-  m_fontSizeBase: 24
+  m_fontSize: 15
+  m_fontSizeBase: 15
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 0
   m_fontSizeMax: 0
-  m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -5930,7 +5930,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 00000000
+  m_ActiveFontFeatures: 
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -16616,7 +16616,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 9faefced360356649b43a81c106a3ce5, type: 3}
+  m_Sprite: {fileID: 4028609250493642872, guid: 8344ad27820bc984483b9bd5c6194726, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -22447,7 +22447,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 9faefced360356649b43a81c106a3ce5, type: 3}
+  m_Sprite: {fileID: 4028609250493642872, guid: 8344ad27820bc984483b9bd5c6194726, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -25995,17 +25995,17 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Config
+  m_text: "\u8A2D\u5B9A"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8ccc43fac774d8c4ba1dfd3d8e584112, type: 2}
-  m_sharedMaterial: {fileID: 5448154608910584420, guid: 8bfb12eadd84220469d7024e4d79ae08, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 44ce208b68babb1438b8ab2320c8279a, type: 2}
+  m_sharedMaterial: {fileID: 793938890640283385, guid: 44ce208b68babb1438b8ab2320c8279a, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -26022,14 +26022,14 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 24
-  m_fontSizeBase: 24
+  m_fontSize: 15
+  m_fontSizeBase: 15
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -26044,7 +26044,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
-  m_ActiveFontFeatures: 00000000
+  m_ActiveFontFeatures: 6e72656b
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -26708,17 +26708,17 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Load
+  m_text: "\u8B80\u53D6"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8ccc43fac774d8c4ba1dfd3d8e584112, type: 2}
-  m_sharedMaterial: {fileID: 5448154608910584420, guid: 8bfb12eadd84220469d7024e4d79ae08, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 44ce208b68babb1438b8ab2320c8279a, type: 2}
+  m_sharedMaterial: {fileID: 793938890640283385, guid: 44ce208b68babb1438b8ab2320c8279a, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -26735,14 +26735,14 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 24
-  m_fontSizeBase: 24
+  m_fontSize: 15
+  m_fontSizeBase: 15
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -26757,7 +26757,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
-  m_ActiveFontFeatures: 00000000
+  m_ActiveFontFeatures: 6e72656b
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -27417,7 +27417,7 @@ MonoBehaviour:
   m_text: Gallery
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8ccc43fac774d8c4ba1dfd3d8e584112, type: 2}
-  m_sharedMaterial: {fileID: 5448154608910584420, guid: 8bfb12eadd84220469d7024e4d79ae08, type: 2}
+  m_sharedMaterial: {fileID: -1686075178704036061, guid: 8ccc43fac774d8c4ba1dfd3d8e584112, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -27463,7 +27463,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
-  m_ActiveFontFeatures: 00000000
+  m_ActiveFontFeatures: 6e72656b
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -28546,10 +28546,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0
-    y: 0.0005710088
-    width: 1
-    height: 0.998858
+    x: 0.21326163
+    y: 0
+    width: 0.57347673
+    height: 1
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -28674,7 +28674,7 @@ MonoBehaviour:
     fadeInTime: 1
     duration: 2
     fadeOutTime: 1
-    allowSkip: 0
+    allowSkip: 1
   videoPlayer: {fileID: 0}
 --- !u!114 &1561633315
 MonoBehaviour:
@@ -29999,7 +29999,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 9faefced360356649b43a81c106a3ce5, type: 3}
+  m_Sprite: {fileID: 4028609250493642872, guid: 8344ad27820bc984483b9bd5c6194726, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -31168,7 +31168,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1733304332
 RectTransform:
   m_ObjectHideFlags: 0
@@ -31244,7 +31244,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 87ff36c47f4bb3445a5ef5d6ba56c375, type: 3}
+  m_Sprite: {fileID: 7854205545065800276, guid: 0498e059fd0693a4aae0cd2bd77f9ff6, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -31484,7 +31484,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 9faefced360356649b43a81c106a3ce5, type: 3}
+  m_Sprite: {fileID: 4028609250493642872, guid: 8344ad27820bc984483b9bd5c6194726, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -33111,27 +33111,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 22400000, guid: c1f3d3f3f7140974c83fcaa0e8308e46, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0.5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 22400000, guid: c1f3d3f3f7140974c83fcaa0e8308e46, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0.5
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 22400000, guid: c1f3d3f3f7140974c83fcaa0e8308e46, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 0.5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 22400000, guid: c1f3d3f3f7140974c83fcaa0e8308e46, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 0.5
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 22400000, guid: c1f3d3f3f7140974c83fcaa0e8308e46, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 544
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 22400000, guid: c1f3d3f3f7140974c83fcaa0e8308e46, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 172
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 22400000, guid: c1f3d3f3f7140974c83fcaa0e8308e46, type: 3}
       propertyPath: m_LocalPosition.x
@@ -33163,11 +33163,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 22400000, guid: c1f3d3f3f7140974c83fcaa0e8308e46, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 670
       objectReference: {fileID: 0}
     - target: {fileID: 22400000, guid: c1f3d3f3f7140974c83fcaa0e8308e46, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: -117
       objectReference: {fileID: 0}
     - target: {fileID: 22400000, guid: c1f3d3f3f7140974c83fcaa0e8308e46, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -34308,7 +34308,7 @@ MonoBehaviour:
   m_text: Back
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8ccc43fac774d8c4ba1dfd3d8e584112, type: 2}
-  m_sharedMaterial: {fileID: 5448154608910584420, guid: 8bfb12eadd84220469d7024e4d79ae08, type: 2}
+  m_sharedMaterial: {fileID: -1686075178704036061, guid: 8ccc43fac774d8c4ba1dfd3d8e584112, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -34354,7 +34354,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
-  m_ActiveFontFeatures: 00000000
+  m_ActiveFontFeatures: 6e72656b
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -36646,7 +36646,7 @@ MonoBehaviour:
   m_text: LOAD
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8ccc43fac774d8c4ba1dfd3d8e584112, type: 2}
-  m_sharedMaterial: {fileID: 5448154608910584420, guid: 8bfb12eadd84220469d7024e4d79ae08, type: 2}
+  m_sharedMaterial: {fileID: -1686075178704036061, guid: 8ccc43fac774d8c4ba1dfd3d8e584112, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -36692,7 +36692,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
-  m_ActiveFontFeatures: 00000000
+  m_ActiveFontFeatures: 6e72656b
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
